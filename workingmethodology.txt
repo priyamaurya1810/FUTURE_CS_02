@@ -1,0 +1,41 @@
+WORKING METHODOLOGY
+
+1. How My Project Works
+
+My project checks emails and finds some signs of fake or suspicious emails.
+
+2. Working Steps
+
+1. Open the website.
+2. Enter the sender's email address.
+3. Enter the email subject.
+4. Enter the email message.
+5. Click on the Analyze Email button.
+6. The system checks the email.
+7. The result is displayed on the screen.
+
+3. What Does the System Check?
+
+- Urgent words in the email.
+- Password or OTP requests.
+- Suspicious messages.
+- Short links.
+- Wrong email address format.
+
+4. Results
+
+- SAFE – No common warning signs found.
+- SUSPICIOUS – Some warning signs found.
+- PHISHING – Strong warning signs found.
+
+5. Safety Tips
+
+- Do not click unknown links.
+- Do not share passwords.
+- Never share OTPs.
+- Check the sender's email.
+- Avoid suspicious emails.
+
+6. Conclusion
+
+This project helps people understand fake emails and stay safe online.

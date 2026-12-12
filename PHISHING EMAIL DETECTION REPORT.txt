@@ -1,0 +1,65 @@
+PHISHING EMAIL DETECTION SYSTEM
+
+Internship Project Report
+
+1. Introduction
+
+Phishing is a trick used to steal personal information through fake emails. This project helps us find signs of fake emails.
+
+2. Project Goals
+
+- To learn about phishing.
+- To find fake emails.
+- To check suspicious messages.
+- To help people stay safe online.
+
+3. Tools Used
+
+- HTML
+- CSS
+- JavaScript
+- Google Chrome
+
+4. Project Features
+
+- Enter the sender's email.
+- Enter the email subject.
+- Enter the email message.
+- Click the Analyze Email button.
+- See the result on the screen.
+
+5. How the Project Works
+
+1. Open the website.
+2. Enter the email details.
+3. Click the Analyze Email button.
+4. The system checks the email.
+5. The result is shown on the screen.
+
+6. Signs of Fake Emails
+
+- Unknown sender.
+- Messages that create fear or hurry.
+- Requests for passwords or OTPs.
+- Unknown links.
+- Fake gifts and offers.
+
+7. Safety Tips
+
+- Do not click unknown links.
+- Never share your password or OTP.
+- Check the sender's email.
+- Read emails carefully.
+- Ask for help if an email looks suspicious.
+
+8. Testing
+
+I tested my project using sample emails. My normal newsletter email showed SAFE. I also tested a suspicious email and recorded its actual result in my test cases.
+
+9. Conclusion
+
+I learned about phishing emails and how to identify some common warning signs. This project also helped me learn basic HTML, CSS and JavaScript.
+
+10. Project Limitation
+
+This is a basic project. It checks common warning signs but may not find every fake email.

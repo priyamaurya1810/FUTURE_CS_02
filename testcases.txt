@@ -1,0 +1,16 @@
+Test 1: Safe Email
+Sender: support@amazon.in
+Subject: Your Order Has Been Confirmed
+Message:
+Thank you for shopping with us. Your order has been successfully placed. You can check your order status by visiting your Amazon account.
+Expected Result: SAFE
+Actual Result: SAFE
+Status: Passed
+Test 2: Phishing Email
+Sender: account-security@amaz0n-support.com
+Subject: Urgent: Your Amazon Account Needs Verification
+Message:
+Dear Customer,
+We noticed unusual activity on your account. Your account may be temporarily restricted. Please verify your account details using the link below to avoid interruption.
+Thank you,
+Account Security Team

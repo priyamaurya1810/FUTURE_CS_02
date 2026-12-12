@@ -1,0 +1,45 @@
+PROJECT INTRODUCTION
+
+Project Name
+
+Phishing Email Detection System
+
+1. Introduction
+
+Phishing is a type of online fraud. In this, fake emails are sent to people to steal their personal information like passwords, OTPs and bank details.
+
+This project helps to find some common signs of phishing emails.
+
+2. Project Objectives
+
+1. To learn about phishing emails.
+2. To identify fake and suspicious emails.
+3. To check email sender, subject and message.
+4. To give safety tips to users.
+5. To spread awareness about cyber security.
+
+3. Technologies Used
+
+- HTML – To create the webpage.
+- CSS – To make the webpage look good.
+- JavaScript – To check and analyse emails.
+- Google Chrome – To run the project.
+
+4. Main Features
+
+1. Enter sender email address.
+2. Enter email subject.
+3. Enter email message.
+4. Check the email.
+5. Show SAFE, SUSPICIOUS or PHISHING results.
+6. Give safety tips.
+
+5. Purpose of Project
+
+The main purpose is to help people understand phishing emails and stay safe from online fraud.
+
+6. Conclusion
+
+I learned about phishing emails and basic cyber security through this project. I also learned how to use HTML, CSS and JavaScript to create a simple website.
+
+Note: This is a basic educational project. It cannot detect every phishing email.

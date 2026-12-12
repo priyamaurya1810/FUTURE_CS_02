@@ -1,0 +1,30 @@
+PHISHING EMAIL INDICATORS
+
+What is Phishing?
+
+Phishing is a fake message sent by someone to steal our personal information.
+
+Signs of a Fake Email
+
+1. Unknown Sender: The email comes from someone we don't know.
+
+2. Urgent Message: The email tells us to act quickly.
+
+3. Password Request: The email asks for our password or OTP.
+
+4. Unknown Links: The email contains strange or unsafe links.
+
+5. Spelling Mistakes: The email has spelling mistakes.
+
+6. Fake Offers: The email promises free gifts or prizes.
+
+Why is Phishing Harmful?
+
+- It can steal our personal details.
+- It can put our accounts at risk.
+- It can cause money loss.
+- It can misuse our information.
+
+Conclusion
+
+We should check every email carefully. Never trust unknown links or share our passwords and OTPs.

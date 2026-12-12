@@ -1,0 +1,33 @@
+PHISHING EMAIL ANALYSIS
+
+Project: Phishing Email Detection & Awareness System
+
+Email ID: EMAIL-001
+
+1. Sender:
+security-alert@example.invalid
+
+2. Subject:
+Urgent! Your account will be blocked.
+
+3. Suspicious Indicators:
+- Urgent language
+- Threatening message
+- Generic greeting
+- Unverified sender
+
+4. Classification:
+SUSPICIOUS
+
+5. Risk Level:
+Medium (preliminary)
+
+6. Reason:
+The email contains suspicious language and
+the sender identity has not been verified.
+
+7. Recommended Action:
+- Do not click unknown links.
+- Verify the sender independently.
+- Never share passwords or OTPs.
+-
